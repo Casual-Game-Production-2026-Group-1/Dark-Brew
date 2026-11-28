@@ -9,6 +9,7 @@ using static Utilities;
 public class Brewer : Appliance
 {
     public Gauge brewer_gauge;
+    public float speed = 1.5f;
     bool brewing = false;
 
     // 0: unbrewed, 1: light_brew, 2: medium_brew, 3: dark_brew, 4: overbrewed
@@ -22,7 +23,7 @@ public class Brewer : Appliance
         // Start brewing if ingredient is valid
         if (!brewing && activating_ingredient != null)
         {
-            brewer_gauge.SetProgress(100.0f, 1.5f);
+            brewer_gauge.SetProgress(100.0f, speed);
             // Set roast type
             if (input_name == "light_grounds")
             {
@@ -70,8 +71,8 @@ public class Brewer : Appliance
                 brew_state = "overbrewed";
             }
 
-            activating_coffee.ingredients.Add(brew_state);
-            activating_coffee.ingredients.Add(roast_type);
+            activating_coffee.AddToCoffee(roast_type);
+            activating_coffee.AddToCoffee(brew_state);
 
             brewer_gauge.SetProgress(0.0f, 9999.0f);
 
