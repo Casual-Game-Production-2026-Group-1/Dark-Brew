@@ -71,7 +71,7 @@ public class Brewer : Appliance
                 brew_state = "overbrewed";
             }
 
-            activating_coffee.AddToCoffee(roast_type);
+            activating_coffee.AddToCoffee(roast_type, "Roast");
             activating_coffee.AddToCoffee(brew_state);
 
             brewer_gauge.SetProgress(0.0f, 9999.0f);

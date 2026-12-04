@@ -4,6 +4,7 @@ using static Utilities;
 public class Ingredient : Draggable
 {
     public string ingredient_name = "[Ingredient name]";
+    public string ingredient_type = "[Roast, Powder, Syrup, Milk, None]";
     public bool addable_to_coffee = true;
     public bool kill_on_add = false;
     bool overlapping = false;
@@ -33,7 +34,7 @@ public class Ingredient : Draggable
             Coffee overlapping_coffee = overlapping_object.GetComponent<Coffee>();
             if (addable_to_coffee && overlapping_coffee != null && !overlapping_coffee.ingredients.Contains(ingredient_name))
             {
-                overlapping_coffee.AddToCoffee(ingredient_name);
+                overlapping_coffee.AddToCoffee(ingredient_name, ingredient_type);
                 if (audio_source != null && add_to_coffee_sound != null)
                 {
                     PlayOneShotRandomPitch(audio_source, add_to_coffee_sound);

@@ -13,6 +13,9 @@ public class Coffee : Draggable
     public AudioClip submit_correct_cound;
     public AudioClip submit_incorrect_cound;
     public SpriteRenderer coffee_liquid;
+    public SpriteRenderer milk_overlay;
+    public SpriteRenderer syrup_overlay;
+    public SpriteRenderer spice_overlay;
     bool overlapping = false;
     GameObject overlapping_object;
 
@@ -25,35 +28,85 @@ public class Coffee : Draggable
     protected override void Update()
     {
         base.Update();
-        coffee_liquid.sortingOrder = this.GetComponent<SpriteRenderer>().sortingOrder - 1;
+        coffee_liquid.sortingOrder = this.GetComponent<SpriteRenderer>().sortingOrder - 4;
+        milk_overlay.sortingOrder = this.GetComponent<SpriteRenderer>().sortingOrder - 3;
+        syrup_overlay.sortingOrder = this.GetComponent<SpriteRenderer>().sortingOrder - 2;
+        spice_overlay.sortingOrder = this.GetComponent<SpriteRenderer>().sortingOrder - 1;
     }
 
-    public void AddToCoffee(string ingredient_name)
+    public void AddToCoffee(string ingredient_name, string ingredient_type = "")
     {
         ingredients.Add(ingredient_name);
-        if (ingredient_name == "light_roast")
+        if (ingredient_type == "Roast")
         {
-            coffee_liquid.color = new Color(0.604f, 0.443f, 0.275f);
+            if (ingredient_name == "light_roast")
+            {
+                coffee_liquid.color = new Color(0.604f, 0.443f, 0.275f);
+            }
+            else if (ingredient_name == "medium_roast")
+            {
+                coffee_liquid.color = new Color(0.653f, 0.243f, 0.216f);
+            }
+            else if (ingredient_name == "dark_roast")
+            {
+                coffee_liquid.color = new Color(0.455f, 0.243f, 0.129f);
+            }
+            else if (ingredient_name == "light_brew")
+            {
+                coffee_liquid.color = new Color(coffee_liquid.color.r + 0.6f, coffee_liquid.color.g + 0.06f, coffee_liquid.color.b + 0.06f);
+            }
+            else if (ingredient_name == "medium_brew")
+            { }
+            else if (ingredient_name == "dark_brew")
+            {
+                coffee_liquid.color = new Color(coffee_liquid.color.r - 0.06f, coffee_liquid.color.g - 0.06f, coffee_liquid.color.b - 0.06f);
+            }
+            coffee_liquid.color = new Color(coffee_liquid.color.r, coffee_liquid.color.g, coffee_liquid.color.b, 1.0f);
         }
-        else if (ingredient_name == "medium_roast")
+        else if (ingredient_type == "Powder")
         {
-            coffee_liquid.color = new Color(0.653f, 0.243f, 0.216f);
+            if (ingredient_name == "sugar")
+            {
+                spice_overlay.color = new Color(1.0f, 1.0f, 1.0f);
+            }
+            else if (ingredient_name == "salt")
+            {
+                spice_overlay.color = new Color(1.0f, 1.0f, 1.0f);
+            }
+            else if (ingredient_name == "cinnamon")
+            {
+                spice_overlay.color = new Color(0.528f, 0.220f, 0.092f);
+            }
+            else if (ingredient_name == "nutmeg")
+            {
+                spice_overlay.color = new Color(1.0f, 0.623f, 0.164f);
+            }
+            spice_overlay.color = new Color(spice_overlay.color.r, spice_overlay.color.g, spice_overlay.color.b, 1.0f);
         }
-        else if (ingredient_name == "dark_roast")
+        else if (ingredient_type == "Syrup")
         {
-            coffee_liquid.color = new Color(0.455f, 0.243f, 0.129f);
+            if (ingredient_name == "caramel")
+            {
+                syrup_overlay.color = new Color(0.698f, 0.329f, 0.049f);
+            }
+            else if (ingredient_name == "chocolate")
+            {
+                syrup_overlay.color = new Color(0.547f, 0, 0.05f);
+            }
+            syrup_overlay.color = new Color(syrup_overlay.color.r, syrup_overlay.color.g, syrup_overlay.color.b, 1.0f);
         }
-        else if (ingredient_name == "light_brew")
+        else if (ingredient_type == "Milk")
         {
-            coffee_liquid.color = new Color(coffee_liquid.color.r + 0.6f, coffee_liquid.color.g + 0.06f, coffee_liquid.color.b + 0.06f);
+            if (ingredient_name == "animal_milk")
+            {
+                milk_overlay.color = new Color(0.980f, 1.0f, 0.994f);
+            }
+            else if (ingredient_name == "nut_milk")
+            {
+                milk_overlay.color = new Color(1.0f, 0.921f, 0.835f);
+            }
+            milk_overlay.color = new Color(milk_overlay.color.r, milk_overlay.color.g, milk_overlay.color.b, 1.0f);
         }
-        else if (ingredient_name == "medium_brew")
-        { }
-        else if (ingredient_name == "dark_brew")
-        {
-            coffee_liquid.color = new Color(coffee_liquid.color.r - 0.06f, coffee_liquid.color.g - 0.06f, coffee_liquid.color.b - 0.06f);
-        }
-        coffee_liquid.color = new Color(coffee_liquid.color.r, coffee_liquid.color.g, coffee_liquid.color.b, 1.0f);
     }
     protected override void Dropped()
     {
@@ -129,5 +182,8 @@ public class Coffee : Draggable
     {
         ingredients.Clear();
         coffee_liquid.color = new Color(coffee_liquid.color.r, coffee_liquid.color.g, coffee_liquid.color.b, 0.0f);
+        milk_overlay.color = new Color(milk_overlay.color.r, milk_overlay.color.g, milk_overlay.color.b, 0.0f);
+        syrup_overlay.color = new Color(syrup_overlay.color.r, syrup_overlay.color.g, syrup_overlay.color.b, 0.0f);
+        spice_overlay.color = new Color(spice_overlay.color.r, spice_overlay.color.g, spice_overlay.color.b, 0.0f);
     }
 }
