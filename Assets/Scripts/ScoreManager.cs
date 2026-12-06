@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class ScoreManager : MonoBehaviour
 {
@@ -10,6 +11,8 @@ public class ScoreManager : MonoBehaviour
     public int coffeeScore = 0;
     public int dialogueScore = 0;
     public int stars = 0;
+    public int localCof = 0;
+    public int localDia = 0;
     public SceneController sceneCon;
     int customerCount;
 
@@ -20,7 +23,7 @@ public class ScoreManager : MonoBehaviour
             customerCount = sceneCon.customers.Count;
             Debug.Log(customerCount + " customers.");
         }
-        
+
         if (Instance == null)
         {
             Instance = this;
@@ -47,39 +50,43 @@ public class ScoreManager : MonoBehaviour
             stars = 3;
         }
         //temporary failstate debug
-        if (coffeeScore < 0 && dialogueScore < 0)
+        if (localCof < 0 && localDia < 0)
         {
-            Debug.Log("failstate");
+            lose();
         }
         //temporary coffee score subtraction debug
         if (Input.GetKeyDown(KeyCode.C))
         {
-            addCoffee();
+            subCoffee();
         }
         if (Input.GetKeyDown(KeyCode.D))
         {
-            addDialogue();
+            subDialogue();
         }
     }
 
     public void addCoffee()
     {
         coffeeScore += 1;
+        localCof += 1;
     }
 
     public void addDialogue()
     {
         dialogueScore += 1;
+        localDia += 1;
     }
 
     public void subCoffee()
     {
         coffeeScore -= 1;
+        localCof -= 1;
     }
 
     public void subDialogue()
     {
         dialogueScore -= 1;
+        localDia -= 1;
     }
 
     public void getDialogue(int score)
@@ -93,6 +100,17 @@ public class ScoreManager : MonoBehaviour
             subDialogue();
         }
     }
-    //TODO: have score calculate based on number of characters per day
 
+    public void resetLocals()
+    {
+        localCof = 0;
+        localDia = 0;
+    }
+
+    public void lose()
+    {
+        Debug.Log("You died");
+        SceneManager.LoadScene("GameOver");
+
+    }
 }

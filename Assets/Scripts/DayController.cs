@@ -63,7 +63,7 @@ public class DayController : SceneController
             if (customer_patience >= customers[0].max_patience && !lose_state)
             {
                 lose_state = true;
-                Lose();
+                ScoreManager.Instance.lose();
             }
 
             // Placeholder text

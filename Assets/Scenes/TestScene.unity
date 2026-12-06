@@ -2814,6 +2814,7 @@ GameObject:
   - component: {fileID: 2143017698}
   - component: {fileID: 2143017696}
   - component: {fileID: 2143017700}
+  - component: {fileID: 2143017701}
   m_Layer: 0
   m_Name: Day Controller
   m_TagString: Untagged
@@ -2881,6 +2882,25 @@ MonoBehaviour:
   night_bg: {fileID: 1878302855}
   patience_counter: {fileID: 1503869165}
   order_ticket: {fileID: 1564648584}
+--- !u!114 &2143017701
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2143017695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8655d2cb9e4c83d4c8e15f424a3a57e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreManager
+  coffeeScore: 0
+  dialogueScore: 0
+  stars: 0
+  localCof: 0
+  localDia: 0
+  sceneCon: {fileID: 2143017700}
+  charRef: {fileID: 0}
 --- !u!1001 &3358580561452982194
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2903,7 +2923,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1253718884294371687, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 71.80895
+      value: 66.53459
       objectReference: {fileID: 0}
     - target: {fileID: 1253718884294371687, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -2911,7 +2931,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1253718884294371687, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -315.42526
+      value: -294.1157
       objectReference: {fileID: 0}
     - target: {fileID: 1253718884294400763, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: m_AnchorMax.y
