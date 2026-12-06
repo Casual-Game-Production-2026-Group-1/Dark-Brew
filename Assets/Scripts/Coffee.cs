@@ -145,6 +145,7 @@ public class Coffee : Draggable
             if (audio_source != null && submit_correct_cound != null)
             {
                 PlayOneShotRandomPitch(audio_source, submit_correct_cound);
+                ScoreManager.Instance.addCoffee();
             }
             scene_controller.NextCustomer();
         }
@@ -154,6 +155,7 @@ public class Coffee : Draggable
             if (audio_source != null && submit_incorrect_cound != null)
             {
                 PlayOneShotRandomPitch(audio_source, submit_incorrect_cound);
+                ScoreManager.Instance.subCoffee();
             }
             //SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }

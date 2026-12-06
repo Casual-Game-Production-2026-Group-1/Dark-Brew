@@ -23,6 +23,7 @@ public class SceneController : SaveData
     {
         // Override on a per-controller basis
         print("Next customer");
+        ScoreManager.Instance.resetLocals();
     }
 
     public virtual int GetCurrentCustomer()
