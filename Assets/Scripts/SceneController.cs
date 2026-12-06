@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class SceneController : MonoBehaviour
+public class SceneController : SaveData
 {
     public List<CharController> customers = new List<CharController>();
     public List<Drawer> drawers = new List<Drawer>();

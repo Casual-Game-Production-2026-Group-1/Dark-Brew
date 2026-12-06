@@ -1884,11 +1884,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1253718884294371687, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 173.45374
+      value: 161.6663
       objectReference: {fileID: 0}
     - target: {fileID: 1253718884294371687, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 71.80895
+      value: 58.728867
       objectReference: {fileID: 0}
     - target: {fileID: 1253718884294371687, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -1896,7 +1896,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1253718884294371687, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -315.42526
+      value: -321.96533
       objectReference: {fileID: 0}
     - target: {fileID: 1253718884294400763, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2621,9 +2621,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DayController
   customers:
+  - {fileID: 235892440}
   - {fileID: 335525180}
   - {fileID: 1279990655}
-  - {fileID: 235892440}
   - {fileID: 1809803772}
   drawers:
   - {fileID: 688173665}

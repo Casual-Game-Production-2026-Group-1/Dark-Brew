@@ -11,8 +11,9 @@ public class DayController : SceneController
     private bool lose_state = false;
     private float patience_modifier;
 
-    void Start()
+    protected override void Start()
     {
+        base.Start();
         // Hide all customers and reveal the first one
         for (int i = 0; i < customers.Count; i++)
         {
