@@ -35,7 +35,7 @@ public class EndlessController : SceneController
     }
 
     // Update is called once per frames
-    void Update()
+    protected override void Update()
     {
         if (!lose_state)
         {
@@ -119,7 +119,7 @@ public class EndlessController : SceneController
 
     public void FormatTicket()
     {
-        order_ticket.text = string.Join(", \n", customers[current_customer].order);
+        order_ticket.UpdateOrder(customers[current_customer].order, customers[current_customer].character_name);
     }
 
     public void Loop()

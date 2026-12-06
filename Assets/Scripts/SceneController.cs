@@ -10,7 +10,14 @@ public class SceneController : MonoBehaviour
     public Image afternoon_bg;
     public Image night_bg;
     public Text patience_counter;
-    public Text order_ticket;
+    public OrderTicket order_ticket;
+    protected internal float time;
+
+    protected virtual void Update()
+    {
+        time += Time.deltaTime;
+        //print(time);
+    }
 
     public virtual void NextCustomer()
     {
