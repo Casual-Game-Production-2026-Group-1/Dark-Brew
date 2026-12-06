@@ -23,7 +23,7 @@ VAR player_score = 0
 ~ player_score -= 1
 -> Acro1_2
 
-* This is a choice that can only be chosen once
+* Nice.
 -> Acro1_3
 
 
@@ -50,11 +50,17 @@ VAR player_score = 0
 -> Acro2
 
 === Acro1_3 ===
-This is the content of the knot.
+(Acro) Yeah definitely.
+* Any plans?
+-
+(Acro) Nope just relaxing.
+-> Acro2
 -> END
 
 
 
 === Acro2 ===
-I shall see you tomorrow
+(Acro) I gotta run.
+(Acro) Can I have my drink.
+* Here you go have a nice day.
 -> END

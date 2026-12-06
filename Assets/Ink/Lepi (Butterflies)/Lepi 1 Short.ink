@@ -1,7 +1,7 @@
 VAR player_score = 0
 
 * Hi, welcome to Dark Brew, what can I get ya?
-(???) Hello, may I get a Normal Espresso
+(???) Hello, may I get a light roast, medium brew with sugar.
 -
 
 * Sure, coming right up. Can I get a name for the order?

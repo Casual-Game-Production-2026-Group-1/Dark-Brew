@@ -2,8 +2,8 @@ VAR player_score = 0
 (You) Hi Ari, welcome back in.
 * What would you like?
 -
-(Ari) I'll have my usual please.
-* 1 Espresso, coming right up.
+(Ari) I'll have a medium brew, medium roast with espresso, salt, almond milk, and ice please.
+* Coming right up.
 -
 * Hows your day?
 -

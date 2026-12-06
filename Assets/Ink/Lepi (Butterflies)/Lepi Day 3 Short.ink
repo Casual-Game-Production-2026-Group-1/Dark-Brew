@@ -3,8 +3,8 @@ VAR player_score = 0
 (You) Hi Lepi, welcome back in.
 * What would you like today?
 -
-(Lepi) I shall have my usual.
-* One Americano? coming right up.
+(Lepi) I shall have dark brew, dark roast with chocolate, nut milk and sugar.
+* Coming right up.
 -
 (Lepi) Thank you, what a nice day it is.
 * It is nice out.

@@ -3,7 +3,7 @@ VAR player_score = 0
 * What can I get you today Than?
 -
 (Than) I will have a Medium Roast, Light Brew.
-(Than) With Caramel.
+(Than) With Caramel, salt, sugar, nut milk and ice.
 * Sounds good, will be ready soon.
 -
 (Than) Thank you mortal.
