@@ -8,6 +8,7 @@ using static Utilities;
 
 public class Brewer : Appliance
 {
+    public AudioClip completion_sound;
     public Gauge brewer_gauge;
     public float speed = 1.5f;
     bool brewing = false;
@@ -75,6 +76,8 @@ public class Brewer : Appliance
             activating_coffee.AddToCoffee(brew_state);
 
             brewer_gauge.SetProgress(0.0f, 9999.0f);
+
+            PlayOneShotRandomPitch(audio_source, completion_sound);
 
             brewing = false;
         }

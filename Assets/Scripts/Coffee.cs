@@ -45,7 +45,7 @@ public class Coffee : Draggable
             }
             else if (ingredient_name == "medium_roast")
             {
-                coffee_liquid.color = new Color(0.653f, 0.243f, 0.216f);
+                coffee_liquid.color = new Color(0.653f, 0.298f, 0.085f);
             }
             else if (ingredient_name == "dark_roast")
             {
@@ -104,6 +104,10 @@ public class Coffee : Draggable
             else if (ingredient_name == "nut_milk")
             {
                 milk_overlay.color = new Color(1.0f, 0.921f, 0.835f);
+            }
+            else if (ingredient_name == "espresso_shot")
+            {
+                milk_overlay.color = new Color(0.996f, 0.827f, 0.518f);
             }
             milk_overlay.color = new Color(milk_overlay.color.r, milk_overlay.color.g, milk_overlay.color.b, 1.0f);
         }

@@ -37,6 +37,7 @@ public class EndlessController : SceneController
     // Update is called once per frames
     protected override void Update()
     {
+        base.Update();
         if (!lose_state)
         {
             // Customer Patience
