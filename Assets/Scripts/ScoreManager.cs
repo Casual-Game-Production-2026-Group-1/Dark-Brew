@@ -65,15 +65,6 @@ public class ScoreManager : MonoBehaviour
         {
             sceneCon.Lose();
         }
-        //temporary coffee score subtraction debug
-        if (Input.GetKeyDown(KeyCode.C))
-        {
-            subCoffee();
-        }
-        if (Input.GetKeyDown(KeyCode.D))
-        {
-            subDialogue();
-        }
     }
 
     public void addCoffee()
@@ -121,6 +112,35 @@ public class ScoreManager : MonoBehaviour
             endlessScore += 1;
         }
         else localDia = 0;
+    }
+
+    public void dayScore ()
+    {
+        if (sceneCon.day_number == 1)
+        {
+            sceneCon.current_day1_score = stars;
+            sceneCon.SaveFile(new Dictionary<string, int> { { "day1_score", sceneCon.current_day1_score } });
+        }
+        else if (sceneCon.day_number == 2)
+        {
+            sceneCon.current_day2_score = stars;
+            sceneCon.SaveFile(new Dictionary<string, int> { { "day2_score", sceneCon.current_day2_score } });
+        }
+        if (sceneCon.day_number == 3)
+        {
+            sceneCon.current_day3_score = stars;
+            sceneCon.SaveFile(new Dictionary<string, int> { { "day1_score", sceneCon.current_day3_score } });
+        }
+        else if (sceneCon.day_number == 4)
+        {
+            sceneCon.current_day4_score = stars;
+            sceneCon.SaveFile(new Dictionary<string, int> { { "day2_score", sceneCon.current_day4_score } });
+        }
+        if (sceneCon.day_number == 5)
+        {
+            sceneCon.current_day5_score = stars ;
+            sceneCon.SaveFile(new Dictionary<string, int> { { "day1_score", sceneCon.current_day5_score } });
+        }
     }
 
     public void lose()
