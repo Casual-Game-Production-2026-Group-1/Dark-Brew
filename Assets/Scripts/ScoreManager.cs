@@ -48,6 +48,15 @@ public class ScoreManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        //temporary failstate debug
+        if (localCof < 0 && localDia < 0)
+        {
+            sceneCon.Lose();
+        }
+    }
+
+    public void CalcStars()
+    {
         if (coffeeScore / customerCount == 1)
         {
             stars = 1;
@@ -59,11 +68,6 @@ public class ScoreManager : MonoBehaviour
         if (coffeeScore / customerCount == 1 && dialogueScore / customerCount == 1)
         {
             stars = 3;
-        }
-        //temporary failstate debug
-        if (localCof < 0 && localDia < 0)
-        {
-            sceneCon.Lose();
         }
     }
 
@@ -116,6 +120,7 @@ public class ScoreManager : MonoBehaviour
 
     public void dayScore()
     {
+        CalcStars();
         print(stars);
         if (sceneCon.day_number == 1)
         {

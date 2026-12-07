@@ -2540,6 +2540,10 @@ PrefabInstance:
       propertyPath: scene_controller
       value: 
       objectReference: {fileID: 2143017700}
+    - target: {fileID: 2754853741468435572, guid: 11d661f6870d6134280f5af0851e31c7, type: 3}
+      propertyPath: speed
+      value: 2.5
+      objectReference: {fileID: 0}
     - target: {fileID: 3014605968046120962, guid: 11d661f6870d6134280f5af0851e31c7, type: 3}
       propertyPath: scene_controller
       value: 
