@@ -3,7 +3,7 @@ VAR player_score = 0
 (You) Hello Lepi.
 * What drink are we choosin today?
 -
-(Lepi) I'll have a Dark Roast, medium brew with Espresso, animal milk, nutmeg, salt, and caramel.
+(Lepi) I'll have a dark Roast, medium brew with Espresso, animal milk, nutmeg, salt, and caramel.
 * Perfect. Coming up next.
 -
 * How's your day.

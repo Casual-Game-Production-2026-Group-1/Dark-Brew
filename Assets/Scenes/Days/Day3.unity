@@ -486,11 +486,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: 'order.Array.data[0]'
-      value: light_roast
+      value: dark_roast
       objectReference: {fileID: 0}
     - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: 'order.Array.data[1]'
-      value: light_brew
+      value: dark_brew
       objectReference: {fileID: 0}
     - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: 'order.Array.data[2]'
@@ -762,15 +762,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: 'order.Array.data[2]'
-      value: cinnamon
+      value: salt
       objectReference: {fileID: 0}
     - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: 'order.Array.data[3]'
-      value: animal_milk
+      value: sugar
       objectReference: {fileID: 0}
     - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: 'order.Array.data[4]'
-      value: espresso_shot
+      value: nutmeg
       objectReference: {fileID: 0}
     - target: {fileID: 8923680931287946918, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: inkFile
@@ -1458,23 +1458,27 @@ PrefabInstance:
       objectReference: {fileID: 2025644145}
     - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: order.Array.size
-      value: 3
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: 'order.Array.data[0]'
-      value: light_roast
+      value: dark_brew
       objectReference: {fileID: 0}
     - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: 'order.Array.data[1]'
-      value: light_brew
+      value: dark_roast
+      objectReference: {fileID: 0}
+    - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
+      propertyPath: 'order.Array.data[2]'
+      value: chocolate
       objectReference: {fileID: 0}
     - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: 'order.Array.data[3]'
-      value: 
+      value: nut_milk
       objectReference: {fileID: 0}
     - target: {fileID: 8918779520003525486, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: 'order.Array.data[4]'
-      value: 
+      value: sugar
       objectReference: {fileID: 0}
     - target: {fileID: 8923680931287946918, guid: d57b9c73cd76f814b80ff3d41ba176ec, type: 3}
       propertyPath: inkFile
@@ -2568,6 +2572,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2143017698}
   - component: {fileID: 2143017696}
+  - component: {fileID: 2143017701}
   - component: {fileID: 2143017700}
   m_Layer: 0
   m_Name: Day Controller
@@ -2620,6 +2625,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1c60a171f4a16ed4b9c8cfa313839128, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DayController
+  current_global_score: 0
+  current_highest_endless: 0
+  current_day1_score: 0
+  current_day2_score: 0
+  current_day3_score: 0
+  current_day4_score: 0
+  current_day5_score: 0
   customers:
   - {fileID: 235892440}
   - {fileID: 335525180}
@@ -2637,6 +2649,24 @@ MonoBehaviour:
   night_bg: {fileID: 1878302855}
   patience_counter: {fileID: 1503869165}
   order_ticket: {fileID: 1564648584}
+--- !u!114 &2143017701
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2143017695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8655d2cb9e4c83d4c8e15f424a3a57e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreManager
+  coffeeScore: 0
+  dialogueScore: 0
+  stars: 0
+  localCof: 0
+  localDia: 0
+  sceneCon: {fileID: 2143017700}
 --- !u!1001 &5009440504581663490
 PrefabInstance:
   m_ObjectHideFlags: 0

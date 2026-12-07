@@ -2,9 +2,9 @@ VAR player_score = 0
 (You) Hi, Welcome to Dark Brew.
 * What can I get you today Than?
 -
-(Than) I will have a Medium Roast, Light Brew.
-(Than) With Caramel, salt, sugar, nut milk and ice.
-* Sounds good, will be ready soon.
+(Than) I will have a medium roast, light brew.
+(Than) With caramel, salt, sugar, nut milk and ice.
+* Sounds good, it'll be ready soon.
 -
 (Than) Thank you mortal.
 * How is your day?

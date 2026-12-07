@@ -3,8 +3,8 @@ VAR player_score = 0
 (You) Hello Lepi.
 * What drink are we choosin today?
 -
-(Lepi) I'll have a Light Roast, light brew.
-(Lepi) With Tree Milk, with cinnamon, nutmeg and ice.
+(Lepi) I'll have a light Roast, light brew.
+(Lepi) With almond milk, with cinnamon, nutmeg and ice.
 * Perfect. Coming up next.
 -
 (Lepi) How's your day going?

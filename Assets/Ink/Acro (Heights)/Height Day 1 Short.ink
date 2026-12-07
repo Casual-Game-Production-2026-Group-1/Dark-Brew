@@ -3,7 +3,7 @@ VAR player_score = 0
 (You) Hi, Welcome to Dark Brew
 * What can I get ya?
 -
-(???) One Extra Large Iced Cinnamon Medium Roast with Soy Milk
+(???) One extra large iced cinnamon medium roast with almond milk.
 
 * Can I get a name for the order?
 -

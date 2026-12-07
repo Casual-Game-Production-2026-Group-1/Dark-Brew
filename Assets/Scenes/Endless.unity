@@ -4387,6 +4387,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2143017698}
   - component: {fileID: 2143017696}
+  - component: {fileID: 2143017702}
   - component: {fileID: 2143017701}
   m_Layer: 0
   m_Name: Endless Controller
@@ -4439,6 +4440,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d277e1191b3ed6a48aac46f1343fae4e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EndlessController
+  current_global_score: 0
+  current_highest_endless: 0
+  current_day1_score: 0
+  current_day2_score: 0
+  current_day3_score: 0
+  current_day4_score: 0
+  current_day5_score: 0
   customers:
   - {fileID: 1470983367}
   - {fileID: 999372264}
@@ -4458,6 +4466,24 @@ MonoBehaviour:
   patience_counter: {fileID: 1503869165}
   order_ticket: {fileID: 1372632783}
   loop_patience_mod: 0.2
+--- !u!114 &2143017702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2143017695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8655d2cb9e4c83d4c8e15f424a3a57e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreManager
+  coffeeScore: 0
+  dialogueScore: 0
+  stars: 0
+  localCof: 0
+  localDia: 0
+  sceneCon: {fileID: 2143017701}
 --- !u!1001 &5009440504581663490
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4613,6 +4639,30 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4217456709272473924, guid: c767e2036102f0c4ca34f82bcf05274e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4495463565507967406, guid: c767e2036102f0c4ca34f82bcf05274e, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4495463565507967406, guid: c767e2036102f0c4ca34f82bcf05274e, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4495463565507967406, guid: c767e2036102f0c4ca34f82bcf05274e, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4495463565507967406, guid: c767e2036102f0c4ca34f82bcf05274e, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4495463565507967406, guid: c767e2036102f0c4ca34f82bcf05274e, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4495463565507967406, guid: c767e2036102f0c4ca34f82bcf05274e, type: 3}
+      propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7554763589908048467, guid: c767e2036102f0c4ca34f82bcf05274e, type: 3}

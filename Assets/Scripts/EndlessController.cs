@@ -146,4 +146,14 @@ public class EndlessController : SceneController
             current_bg = 0;
         }
     }
+
+    public override void Lose()
+    {
+        if (customers[current_customer].character_name == "Lepi") current_last_death = 0;
+        else if (customers[current_customer].character_name == "Acro") current_last_death = 1;
+        else if (customers[current_customer].character_name == "Ari") current_last_death = 2;
+        else if (customers[current_customer].character_name == "Phobo") current_last_death = 3;
+        else if (customers[current_customer].character_name == "Than") current_last_death = 4;
+        base.Lose();
+    }
 }

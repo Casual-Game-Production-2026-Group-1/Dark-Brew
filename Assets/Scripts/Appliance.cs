@@ -53,6 +53,5 @@ public class Appliance : MonoBehaviour
                 TapActivate();
             }
         }
-        // TODO: Put mouse controls here
     }
 }

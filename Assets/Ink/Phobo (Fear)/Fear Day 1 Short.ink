@@ -3,7 +3,7 @@ VAR player_score = 0
 Hi Welcome to Dark Brew.
 * What can I get ya?
 -
-(???) Uhh hi, can I get a Light Roast, Medium Brew Coffee with Nut Milk and Ice please?
+(???) Uhh hi, can I get a light roast, medium brew coffee with almond milk and ice please?
 * Can I get a name for the order?
 -
 (???) Uhh yeah, its uh Phobo.

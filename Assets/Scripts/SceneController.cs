@@ -32,9 +32,10 @@ public class SceneController : SaveData
         return 0;
     }
 
-    public void Lose()
+    public virtual void Lose()
     {
-        // TODO: Replace with fail state code
+        SaveFile(new Dictionary<string, int> { { "last_death", current_last_death } });
+        ScoreManager.Instance.lose();
     }
 
     // Close all drawers

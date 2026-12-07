@@ -3,7 +3,7 @@ VAR player_score = 0
 (You) Hi, Welcome to Dark Brew
 * What can I get ya?
 -
-(???) I'll have a Caramel light roast, medium brew with ice please.
+(???) I'll have a caramel light roast, medium brew with ice please.
 (You) Perfect, coming right up.
 * Can I get a name for your order?
 -

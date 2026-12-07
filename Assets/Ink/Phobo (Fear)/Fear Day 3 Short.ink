@@ -2,7 +2,7 @@ VAR player_score = 0
 (You) Hi, Welcome to Dark Brew.
 * What can I get you today?
 -
-(Phobo) I'll have a Dark Brew, Dark Roast with Espresso, salt, caramel, chocolate, and ice.
+(Phobo) I'll have a dark brew, dark roast with espresso, salt, caramel, chocolate, and ice.
 * Perfect, I will get right to it.
 -
 (Phobo) How is your day?

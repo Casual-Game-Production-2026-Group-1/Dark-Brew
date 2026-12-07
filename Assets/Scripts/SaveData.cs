@@ -14,11 +14,13 @@ public class SaveData : MonoBehaviour
     public int current_day3_score = 0;
     public int current_day4_score = 0;
     public int current_day5_score = 0;
+    public int current_last_death = 0;
 
     protected virtual void Start()
     {
         CreateFile();
         LoadFile();
+        SaveFile(new Dictionary<string, int> { { "last_death", current_last_death } });
     }
 
     public void CreateFile(bool overwrite = false)
@@ -37,7 +39,7 @@ public class SaveData : MonoBehaviour
         else file = File.Create(destination);
 
         // Format new data
-        GameData data = new GameData(current_global_score, current_highest_endless, current_day1_score, current_day2_score, current_day3_score, current_day4_score, current_day5_score);
+        GameData data = new GameData(current_global_score, current_highest_endless, current_day1_score, current_day2_score, current_day3_score, current_day4_score, current_day5_score, current_last_death);
         BinaryFormatter bf = new BinaryFormatter();
         bf.Serialize(file, data);
         file.Close();
@@ -50,7 +52,8 @@ public class SaveData : MonoBehaviour
         FileStream file;
 
         // Verify it exists, return error if it doesn't
-        if (File.Exists(destination)) file = File.OpenWrite(destination);
+        // Open to read
+        if (File.Exists(destination)) file = File.OpenRead(destination);
         else
         {
             Debug.LogError("File not found");
@@ -59,6 +62,7 @@ public class SaveData : MonoBehaviour
 
         BinaryFormatter bf = new BinaryFormatter();
         GameData data = (GameData)bf.Deserialize(file);
+        file.Close();
 
         // Update save file with data we want to save
         foreach (var entry in save_data)
@@ -70,6 +74,16 @@ public class SaveData : MonoBehaviour
             if (entry.Key == "day3_score") data.day3_score = entry.Value;
             if (entry.Key == "day4_score") data.day4_score = entry.Value;
             if (entry.Key == "day5_score") data.day5_score = entry.Value;
+            if (entry.Key == "last_death") data.last_death = entry.Value;
+        }
+
+        // Verify it exists, return error if it doesn't
+        // Open to write
+        if (File.Exists(destination)) file = File.OpenWrite(destination);
+        else
+        {
+            Debug.LogError("File not found");
+            return;
         }
 
         bf.Serialize(file, data);
@@ -82,6 +96,7 @@ public class SaveData : MonoBehaviour
         Debug.Log("Day 3 score: " + data.day3_score);
         Debug.Log("Day 4 score: " + data.day4_score);
         Debug.Log("Day 5 score: " + data.day5_score);
+        Debug.Log("Last death: " + data.last_death);
     }
 
     public void LoadFile()
@@ -110,6 +125,7 @@ public class SaveData : MonoBehaviour
         current_day3_score = data.day3_score;
         current_day4_score = data.day4_score;
         current_day5_score = data.day5_score;
+        current_last_death = data.last_death;
 
         Debug.Log("Global score: " + data.global_score);
         Debug.Log("Highest endless: " + data.highest_endless);
@@ -118,6 +134,6 @@ public class SaveData : MonoBehaviour
         Debug.Log("Day 3 score: " + data.day3_score);
         Debug.Log("Day 4 score: " + data.day4_score);
         Debug.Log("Day 5 score: " + data.day5_score);
+        Debug.Log("Last death: " + data.last_death);
     }
-
 }

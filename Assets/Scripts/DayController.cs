@@ -64,7 +64,7 @@ public class DayController : SceneController
             if (customer_patience >= customers[0].max_patience && !lose_state)
             {
                 lose_state = true;
-                ScoreManager.Instance.lose();
+                Lose();
             }
 
             // Placeholder text
@@ -114,5 +114,16 @@ public class DayController : SceneController
     public void FormatTicket()
     {
         order_ticket.UpdateOrder(customers[0].order, customers[0].character_name);
+    }
+
+    public override void Lose()
+    {
+        print(customers[0].character_name);
+        if (customers[0].character_name == "Lepi") current_last_death = 0;
+        else if (customers[0].character_name == "Acro") current_last_death = 1;
+        else if (customers[0].character_name == "Ari") current_last_death = 2;
+        else if (customers[0].character_name == "Phobo") current_last_death = 3;
+        else if (customers[0].character_name == "Than") current_last_death = 4;
+        base.Lose();
     }
 }

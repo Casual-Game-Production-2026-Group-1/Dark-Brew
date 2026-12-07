@@ -3,7 +3,7 @@ VAR player_score = 0
 (You) Hi Welcome to Dark Brew
 * What can I get ya?
 -
-(???) Can I get 2 Espressos please?
+(???) Can I get an espresso please? And make it dark.
 * Yes miss, coming right up. Can I get a name?
 -
 (Ari) Thank you, Im in a bit of a hurry. It's Ari.

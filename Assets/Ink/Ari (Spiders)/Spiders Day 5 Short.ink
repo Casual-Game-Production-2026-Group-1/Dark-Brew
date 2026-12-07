@@ -2,8 +2,8 @@ VAR player_score = 0
 (You) Hi Ari, welcome back in.
 * What would you like?
 -
-(Ari) I'll have my a Medium Roast, dark brew.
-(Ari) With cow milk, cinnamon, salt and ice.
+(Ari) I'll have a medium Roast, dark brew.
+(Ari) With cow's milk, cinnamon, salt and ice.
 * Coming right up.
 -
 (Ari) I finished my book.

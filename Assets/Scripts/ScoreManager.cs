@@ -52,7 +52,7 @@ public class ScoreManager : MonoBehaviour
         //temporary failstate debug
         if (localCof < 0 && localDia < 0)
         {
-            lose();
+            sceneCon.Lose();
         }
         //temporary coffee score subtraction debug
         if (Input.GetKeyDown(KeyCode.C))

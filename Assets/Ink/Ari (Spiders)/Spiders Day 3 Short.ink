@@ -3,7 +3,7 @@ VAR player_score = 0
 * What would you like?
 -
 (Ari) I'll have my usual please.
-* 1 Espresso, coming right up.
+* One espresso, dark, coming right up.
 -
 (Ari) Thank you. Hows your shift going?
 * Good so far, hows your day?

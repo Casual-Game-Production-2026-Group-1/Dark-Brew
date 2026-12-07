@@ -8,8 +8,10 @@ public class GameData
     public int day3_score;
     public int day4_score;
     public int day5_score;
+    // 0 = lepi, 1 = acro, 2 = ari, 3 = phobo, 4 = than
+    public int last_death;
 
-    public GameData(int global_scoreInt, int highest_endlessInt, int day1_scoreInt, int day2_scoreInt, int day3_scoreInt, int day4_scoreInt, int day5_scoreInt)
+    public GameData(int global_scoreInt, int highest_endlessInt, int day1_scoreInt, int day2_scoreInt, int day3_scoreInt, int day4_scoreInt, int day5_scoreInt, int last_deathInt)
     {
         global_score = global_scoreInt;
         highest_endless = highest_endlessInt;
@@ -18,5 +20,6 @@ public class GameData
         day3_score = day3_scoreInt;
         day4_score = day4_scoreInt;
         day5_score = day5_scoreInt;
+        last_death = last_deathInt;
     }
 }
