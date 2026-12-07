@@ -18,6 +18,7 @@ public class Draggable : TouchManager
     protected AudioSource audio_source;
     public AudioClip grab_sound;
     public AudioClip drop_sound;
+    public GameObject shadow;
 
     UnityEngine.Vector3 init_pos;
     UnityEngine.Vector3 init_local_pos;
@@ -50,6 +51,10 @@ public class Draggable : TouchManager
             // Start following when the player holds the object
             this.transform.position = new UnityEngine.Vector3(touch_point.x, touch_point.y, init_pos.z);
             this.GetComponent<SpriteRenderer>().sortingOrder = 999;
+            if (shadow != null && shadow.activeSelf)
+            {
+                shadow.SetActive(false);
+            }
         }
         if (!grabbed)
         {
@@ -68,6 +73,10 @@ public class Draggable : TouchManager
                 this.transform.localPosition = UnityEngine.Vector3.Lerp(this.transform.localPosition, lerp_local_pos, interp_ratio);
 
                 elapsed_time += 1;
+            }
+            if (shadow != null && !shadow.activeSelf)
+            {
+                shadow.SetActive(true);
             }
             this.GetComponent<SpriteRenderer>().sortingOrder = init_order;
         }

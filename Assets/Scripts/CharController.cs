@@ -10,6 +10,7 @@ using static Utilities;
 
 public class CharController : MonoBehaviour
 {
+    public string character_name;
     public List<string> order = new List<string>();
 
     // How much patience the character has until a fail state
@@ -37,16 +38,33 @@ public class CharController : MonoBehaviour
         rng.Shuffle(brews);
         order.Add(brews[0]);
         // Pick random optionals
-        string[] other = { "ice", "animal_milk", "nut_milk", "cinnamon", "nutmeg", "salt", "sugar", "caramel", "chocolate", "espresso_shot" };
+        string[] other = { "ice", "cinnamon", "nutmeg", "salt", "sugar", "caramel", "chocolate", "espresso_shot" };
+        string[] milk = { "animal_milk", "nut_milk" };
         rng.Shuffle(other);
         // Logorithmic chance to add an ingredient (higher mod is higher chance)
         float perc = 1 - (1 / (1 + 0.2f * (mod + 1)));
+        float chance;
         for (int i = 0; i < other.Length; i++)
         {
-            float chance = UnityEngine.Random.Range(0.00f, 1.00f);
+            chance = UnityEngine.Random.Range(0.00f, 1.00f);
             if (perc >= chance)
             {
                 order.Add(other[i]);
+            }
+        }
+        // Add milks
+        chance = UnityEngine.Random.Range(0.00f, 1.00f);
+        if (perc >= chance)
+        {
+            // Coinflip between animal or nut milk if chance succeeds
+            chance = UnityEngine.Random.Range(0.00f, 1.00f);
+            if (chance >= 0.5)
+            {
+                order.Add(milk[1]);
+            }
+            else
+            {
+                order.Add(milk[0]);
             }
         }
     }

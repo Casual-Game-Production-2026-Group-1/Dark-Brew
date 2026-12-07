@@ -11,6 +11,30 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/TestScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Days/Day1.unity
+    guid: 3db9832827ee2ce469b4b9c631b0770e
+  - enabled: 1
+    path: Assets/Scenes/Days/Day2.unity
+    guid: ec00c7e434ba5c54eb43ccab1721f203
+  - enabled: 1
+    path: Assets/Scenes/Days/Day3.unity
+    guid: 01ba0e6037e7e8e49bcf8ab89364deab
+  - enabled: 1
+    path: Assets/Scenes/Days/Day4.unity
+    guid: bc5af2ea58380dc4b9e40704568fb193
+  - enabled: 1
+    path: Assets/Scenes/Days/Day5.unity
+    guid: 55ed5464001c60b43bb6850a4dc61d19
+  - enabled: 1
+    path: Assets/Scenes/Endless.unity
+    guid: 8d31fe1cdacf43544a2927d11602868f
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 9f4301255abe58f4aa9ffc2257b605cb
+  - enabled: 1
+    path: Assets/Scenes/Results.unity
+    guid: be3f0af905846d74d9641a6e6967e8b5
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 0674bcde5d20ef84f866a7095869d80a, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

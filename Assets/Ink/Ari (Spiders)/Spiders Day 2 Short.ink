@@ -3,10 +3,10 @@ VAR player_score = 0
 
 * What can I get you today, Ari?
 -
-(Ari) I'll have a cinnamon whole latte please.
+(Ari) I'll have a cinnamon, dark roast, light brew animal milk latte please.
 * Coming right up.
 -
-* No 4 espressos today?
+* No espresso today?
 -
 (Ari) Yeah no, the kids are on a field trip for school.
 (Ari) So they will be gone for a few days.

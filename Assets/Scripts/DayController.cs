@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class DayController : SceneController
 {
@@ -11,8 +12,9 @@ public class DayController : SceneController
     private bool lose_state = false;
     private float patience_modifier;
 
-    void Start()
+    protected override void Start()
     {
+        base.Start();
         // Hide all customers and reveal the first one
         for (int i = 0; i < customers.Count; i++)
         {
@@ -36,11 +38,14 @@ public class DayController : SceneController
 
         afternoon_customer = customers.Count - (bg_change * 2);
         night_customer = customers.Count - bg_change;
+
+        patience_counter.Refresh(customers[0].max_patience);
     }
 
     // Update is called once per frames
-    void Update()
+    protected override void Update()
     {
+        base.Update();
         if (!lose_state)
         {
             // Customer Patience
@@ -62,11 +67,11 @@ public class DayController : SceneController
             if (customer_patience >= customers[0].max_patience && !lose_state)
             {
                 lose_state = true;
-                Lose();
+                ScoreManager.Instance.lose();
             }
 
             // Placeholder text
-            patience_counter.text = Mathf.RoundToInt(customer_patience).ToString() + " / " + customers[0].max_patience.ToString();
+            patience_counter.UpdatePatience(customer_patience);
         }
     }
 
@@ -93,24 +98,35 @@ public class DayController : SceneController
             // Change the background based on the current customer
             if (current_customer == afternoon_customer)
             {
-                morning_bg.CrossFadeAlpha(0.0f, 5.0f, false);
-                //afternoon_bg.CrossFadeAlpha(255.0f, 5.0f, false);
+                bg.Afternoon();
             }
             if (current_customer == night_customer)
             {
-                afternoon_bg.CrossFadeAlpha(0.0f, 5.0f, false);
-                //night_bg.CrossFadeAlpha(255.0f, 5.0f, false);
+                bg.Night();
             }
+            patience_counter.Refresh(customers[0].max_patience);
         }
         else
         {
-            // TODO: Replace with end of day code
             print("End of day");
+            ScoreManager.Instance.dayScore();
+            SceneManager.LoadScene("Results");
         }
     }
 
     public void FormatTicket()
     {
-        order_ticket.text = string.Join(", \n", customers[0].order);
+        order_ticket.UpdateOrder(customers[0].order, customers[0].character_name);
+    }
+
+    public override void Lose()
+    {
+        print(customers[0].character_name);
+        if (customers[0].character_name == "Lepi") current_last_death = 0;
+        else if (customers[0].character_name == "Acro") current_last_death = 1;
+        else if (customers[0].character_name == "Ari") current_last_death = 2;
+        else if (customers[0].character_name == "Phobo") current_last_death = 3;
+        else if (customers[0].character_name == "Than") current_last_death = 4;
+        base.Lose();
     }
 }

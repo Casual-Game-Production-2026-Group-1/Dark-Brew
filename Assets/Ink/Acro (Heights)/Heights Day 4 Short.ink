@@ -3,7 +3,7 @@ VAR player_score = 0
 (You) Hey Acro, hows it going?
 * What can I get for you today?
 -
-(Acro) I'll have a dark brew with a shot of espresso please.
+(Acro) I'll have a dark brew. dark roast with a shot of espresso, ice, animal milk, and caramel please.
 * Sounds good Acro.
 -
 * How's the building coming?

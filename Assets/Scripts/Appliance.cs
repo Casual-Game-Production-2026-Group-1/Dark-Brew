@@ -10,7 +10,7 @@ public class Appliance : MonoBehaviour
     public float buffer = 1.0f;
     // Set the zdepth
     public float zdepth = 1.0f;
-    private AudioSource audio_source;
+    protected AudioSource audio_source;
     public AudioClip drop_activate_sound;
     public AudioClip tap_activate_sound;
 
@@ -53,6 +53,5 @@ public class Appliance : MonoBehaviour
                 TapActivate();
             }
         }
-        // TODO: Put mouse controls here
     }
 }

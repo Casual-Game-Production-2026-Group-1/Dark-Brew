@@ -3,7 +3,7 @@ VAR player_score = 0
 * What can I get you today Than?
 -
 (Than) Thank you for remembering my name mortal.
-(Than) I shall have a class of Iced Milk?
+(Than) I shall have a class of iced milk?
 * Okay sure, anything else?
 -
 (Than) That is all.

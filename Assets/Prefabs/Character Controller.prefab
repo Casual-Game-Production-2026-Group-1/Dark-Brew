@@ -63,7 +63,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 11
+  m_SortingOrder: 90
   m_TargetDisplay: 0
 --- !u!114 &5604029235646255543
 MonoBehaviour:
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66e957d58a4584a8894329531ec0b096, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  inkFile: {fileID: 6231892579173505729, guid: 9e9270460c0954b85abe29e3ff163c64, type: 3}
+  inkFile: {fileID: 6231892579173505729, guid: 8ad4bc7031842d84884cb72183988193, type: 3}
   canvas: {fileID: 5932596599250763310}
   textPrefab: {fileID: 9019601256626629283, guid: 49524375fa7d1924a8c04184706e7fde, type: 3}
   buttonPrefab: {fileID: 6129304386537222202, guid: d50de7a1328086e478f02ca9c401437b, type: 3}
@@ -195,7 +195,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bf30885e6aea5c54482260eed9e19270, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  order: []
+  character_name: Lepi
+  order:
+  - medium_roast
+  - animal_milk
+  - espresso_shot
+  - cinnamon
+  - medium_brew
+  max_patience: 100
+  attention_modifier: -1
+  ignore_modifier: 2
 --- !u!1 &7489472216775195124
 GameObject:
   m_ObjectHideFlags: 0
@@ -283,7 +292,7 @@ GameObject:
   - component: {fileID: 7554763589908048467}
   - component: {fileID: 9058182125358048657}
   - component: {fileID: 4866608052262323373}
-  m_Layer: 5
+  m_Layer: 2
   m_Name: Character Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -383,12 +392,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 4217456709272473924}
     m_Modifications:
     - target: {fileID: 816488980374638551, guid: daef7fe1297a1ae4a9205ccc78580009, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 554.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 816488980374638551, guid: daef7fe1297a1ae4a9205ccc78580009, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -3.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 816488980374638551, guid: daef7fe1297a1ae4a9205ccc78580009, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2631115211513719654, guid: daef7fe1297a1ae4a9205ccc78580009, type: 3}
       propertyPath: m_Name
       value: Dialogue Log
+      objectReference: {fileID: 0}
+    - target: {fileID: 4604958308147605426, guid: daef7fe1297a1ae4a9205ccc78580009, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 41.8
       objectReference: {fileID: 0}
     - target: {fileID: 6510960710308400848, guid: daef7fe1297a1ae4a9205ccc78580009, type: 3}
       propertyPath: m_UiScaleMode
@@ -665,11 +686,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6129304386510424768, guid: d50de7a1328086e478f02ca9c401437b, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 173.45374
+      value: 161.6663
       objectReference: {fileID: 0}
     - target: {fileID: 6129304386510424768, guid: d50de7a1328086e478f02ca9c401437b, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 73.16406
+      value: 58.728867
       objectReference: {fileID: 0}
     - target: {fileID: 6129304386510424768, guid: d50de7a1328086e478f02ca9c401437b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -705,7 +726,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6129304386510424768, guid: d50de7a1328086e478f02ca9c401437b, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -397.48047
+      value: -321.96533
       objectReference: {fileID: 0}
     - target: {fileID: 6129304386510424768, guid: d50de7a1328086e478f02ca9c401437b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -726,6 +747,10 @@ PrefabInstance:
     - target: {fileID: 6129304386510469468, guid: d50de7a1328086e478f02ca9c401437b, type: 3}
       propertyPath: m_AnchorMin.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6129304386510469468, guid: d50de7a1328086e478f02ca9c401437b, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 151.6663
       objectReference: {fileID: 0}
     - target: {fileID: 6129304386510469468, guid: d50de7a1328086e478f02ca9c401437b, type: 3}
       propertyPath: m_SizeDelta.y

@@ -15,8 +15,9 @@ public class EndlessController : SceneController
     private bool lose_state = false;
     private float patience_modifier;
 
-    void Start()
+    protected override void Start()
     {
+        base.Start();
         RandomizeCustomers();
         // Hide all customers and reveal the selected one
         for (int i = 0; i < customers.Count; i++)
@@ -32,11 +33,13 @@ public class EndlessController : SceneController
         }
 
         FormatTicket();
+        patience_counter.Refresh(customers[current_customer].max_patience);
     }
 
     // Update is called once per frames
-    void Update()
+    protected override void Update()
     {
+        base.Update();
         if (!lose_state)
         {
             // Customer Patience
@@ -62,7 +65,7 @@ public class EndlessController : SceneController
             }
 
             // Placeholder text
-            patience_counter.text = Mathf.RoundToInt(customer_patience).ToString() + " / " + customers[current_customer].max_patience.ToString();
+            patience_counter.UpdatePatience(customer_patience);
         }
     }
 
@@ -89,6 +92,7 @@ public class EndlessController : SceneController
 
         // Update the patience
         customer_patience = 0.0f;
+        patience_counter.Refresh(customers[current_customer].max_patience);
 
         // Update ticket
         FormatTicket();
@@ -119,7 +123,7 @@ public class EndlessController : SceneController
 
     public void FormatTicket()
     {
-        order_ticket.text = string.Join(", \n", customers[current_customer].order);
+        order_ticket.UpdateOrder(customers[current_customer].order, customers[current_customer].character_name);
     }
 
     public void Loop()
@@ -128,20 +132,28 @@ public class EndlessController : SceneController
         // Loop bg
         if (current_bg == 0)
         {
-            morning_bg.CrossFadeAlpha(0.0f, 5.0f, false);
+            bg.Afternoon();
             current_bg = 1;
         }
         if (current_bg == 1)
         {
-            afternoon_bg.CrossFadeAlpha(0.0f, 5.0f, false);
+            bg.Night();
             current_bg = 2;
         }
         else
         {
-            morning_bg.CrossFadeAlpha(255.0f, 4.0f, false);
-            afternoon_bg.CrossFadeAlpha(255.0f, 5.0f, false);
-            night_bg.CrossFadeAlpha(255.0f, 5.0f, false);
+            bg.Morning();
             current_bg = 0;
         }
+    }
+
+    public override void Lose()
+    {
+        if (customers[current_customer].character_name == "Lepi") current_last_death = 0;
+        else if (customers[current_customer].character_name == "Acro") current_last_death = 1;
+        else if (customers[current_customer].character_name == "Ari") current_last_death = 2;
+        else if (customers[current_customer].character_name == "Phobo") current_last_death = 3;
+        else if (customers[current_customer].character_name == "Than") current_last_death = 4;
+        base.Lose();
     }
 }
