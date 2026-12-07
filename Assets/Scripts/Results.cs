@@ -10,8 +10,9 @@ public class Results : SaveData
     public GameObject star3;
     public SceneController sceneCon;
 
-    public void start()
+    protected override void Start()
     {
+        base.Start();
         showScore();
     }
 
@@ -37,16 +38,16 @@ public class Results : SaveData
         {
             bg.SetActive(false);
         }
-        if (sceneCon.current_day1_score == 1)
+        if (current_day1_score == 1)
         {
             star1.SetActive(true);
         }
-        if (sceneCon.current_day1_score == 2)
+        if (current_day1_score == 2)
         {
             star1.SetActive(true);
             star2.SetActive(true);
         }
-        if (sceneCon.current_day1_score == 3)
+        if (current_day1_score == 3)
         {
             star1.SetActive(true);
             star2.SetActive(true);

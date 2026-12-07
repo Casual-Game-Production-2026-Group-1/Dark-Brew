@@ -226,7 +226,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -434,7 +434,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -655,7 +655,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1170,9 +1170,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1589486085483950213, guid: 21f7c761751126a41a35507aa80500be, type: 3}
       insertIndex: -1
       addedObject: {fileID: 492839679}
-    - targetCorrespondingSourceObject: {fileID: 1589486085483950213, guid: 21f7c761751126a41a35507aa80500be, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 492839680}
   m_SourcePrefab: {fileID: 100100000, guid: 21f7c761751126a41a35507aa80500be, type: 3}
 --- !u!1 &492839666 stripped
 GameObject:
@@ -1208,36 +1205,7 @@ MonoBehaviour:
   star1: {fileID: 211097543}
   star2: {fileID: 308554753}
   star3: {fileID: 478843763}
-  sceneCon: {fileID: 492839680}
---- !u!114 &492839680
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 492839666}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1c60a171f4a16ed4b9c8cfa313839128, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DayController
-  current_global_score: 0
-  current_highest_endless: 0
-  current_day1_score: 0
-  current_day2_score: 0
-  current_day3_score: 0
-  current_day4_score: 0
-  current_day5_score: 0
-  current_last_death: 0
-  current_last_day: 0
-  customers: []
-  drawers: []
-  morning_bg: {fileID: 0}
-  afternoon_bg: {fileID: 0}
-  night_bg: {fileID: 0}
-  patience_counter: {fileID: 0}
-  order_ticket: {fileID: 0}
-  day_number: 0
+  sceneCon: {fileID: 0}
 --- !u!1 &1018354122
 GameObject:
   m_ObjectHideFlags: 0

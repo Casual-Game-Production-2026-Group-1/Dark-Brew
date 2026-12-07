@@ -114,8 +114,9 @@ public class ScoreManager : MonoBehaviour
         else localDia = 0;
     }
 
-    public void dayScore ()
+    public void dayScore()
     {
+        print(stars);
         if (sceneCon.day_number == 1)
         {
             sceneCon.current_day1_score = stars;
@@ -138,7 +139,7 @@ public class ScoreManager : MonoBehaviour
         }
         if (sceneCon.day_number == 5)
         {
-            sceneCon.current_day5_score = stars ;
+            sceneCon.current_day5_score = stars;
             sceneCon.SaveFile(new Dictionary<string, int> { { "day1_score", sceneCon.current_day5_score } });
         }
     }

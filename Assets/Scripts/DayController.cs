@@ -108,7 +108,6 @@ public class DayController : SceneController
         }
         else
         {
-            // TODO: Replace with end of day code
             print("End of day");
             ScoreManager.Instance.dayScore();
             SceneManager.LoadScene("Results");
