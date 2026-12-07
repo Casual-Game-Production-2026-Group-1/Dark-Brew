@@ -132,19 +132,17 @@ public class EndlessController : SceneController
         // Loop bg
         if (current_bg == 0)
         {
-            morning_bg.CrossFadeAlpha(0.0f, 5.0f, false);
+            bg.Afternoon();
             current_bg = 1;
         }
         if (current_bg == 1)
         {
-            afternoon_bg.CrossFadeAlpha(0.0f, 5.0f, false);
+            bg.Night();
             current_bg = 2;
         }
         else
         {
-            morning_bg.CrossFadeAlpha(255.0f, 4.0f, false);
-            afternoon_bg.CrossFadeAlpha(255.0f, 5.0f, false);
-            night_bg.CrossFadeAlpha(255.0f, 5.0f, false);
+            bg.Morning();
             current_bg = 0;
         }
     }

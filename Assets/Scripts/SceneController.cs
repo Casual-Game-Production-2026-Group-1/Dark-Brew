@@ -6,9 +6,7 @@ public class SceneController : SaveData
 {
     public List<CharController> customers = new List<CharController>();
     public List<Drawer> drawers = new List<Drawer>();
-    public Image morning_bg;
-    public Image afternoon_bg;
-    public Image night_bg;
+    public BGCanvas bg;
     public PatienceIcon patience_counter;
     public OrderTicket order_ticket;
     protected internal float time;
@@ -18,6 +16,7 @@ public class SceneController : SaveData
     {
         current_last_day = day_number;
         SaveFile(new Dictionary<string, int> { { "last_day", current_last_day } });
+        bg.Morning();
         base.Start();
     }
 

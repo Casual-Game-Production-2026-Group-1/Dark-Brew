@@ -97,13 +97,11 @@ public class DayController : SceneController
             // Change the background based on the current customer
             if (current_customer == afternoon_customer)
             {
-                morning_bg.CrossFadeAlpha(0.0f, 5.0f, false);
-                //afternoon_bg.CrossFadeAlpha(255.0f, 5.0f, false);
+                bg.Afternoon();
             }
             if (current_customer == night_customer)
             {
-                afternoon_bg.CrossFadeAlpha(0.0f, 5.0f, false);
-                //night_bg.CrossFadeAlpha(255.0f, 5.0f, false);
+                bg.Night();
             }
             patience_counter.Refresh(customers[0].max_patience);
         }
