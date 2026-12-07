@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using static Utilities;
 
 public class GrinderHandle : DraggableAroundPivot
 {
