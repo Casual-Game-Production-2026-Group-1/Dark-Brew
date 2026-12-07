@@ -1649,17 +1649,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 22481992, guid: 1aab6ef84d87c416f8f0b3e1ef3d77d2, type: 3}
   m_PrefabInstance: {fileID: 1503869162}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1503869165 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 11456674, guid: 1aab6ef84d87c416f8f0b3e1ef3d77d2, type: 3}
-  m_PrefabInstance: {fileID: 1503869162}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &1526651172 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2169228458472363626, guid: 11d661f6870d6134280f5af0851e31c7, type: 3}
@@ -1764,6 +1753,95 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dcf821b638e9e004b90ebcee379c25f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrderTicket
+--- !u!1001 &1599665917
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1674895378}
+    m_Modifications:
+    - target: {fileID: 117071960766543458, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: magnitude
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 2439975964689318815, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_Name
+      value: Patience Icon
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 31.486818
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 31.486818
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 31.486818
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -357
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 140.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -42.027515
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+--- !u!4 &1599665918 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6274906958051758154, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+  m_PrefabInstance: {fileID: 1599665917}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1599665919 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 117071960766543458, guid: 5d74d69f994091a41a14021f4fd53453, type: 3}
+  m_PrefabInstance: {fileID: 1599665917}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61b93500bcff68041bca18ea20f5332c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PatienceIcon
 --- !u!1 &1674895374
 GameObject:
   m_ObjectHideFlags: 0
@@ -1863,6 +1941,7 @@ RectTransform:
   - {fileID: 1503869163}
   - {fileID: 83642294}
   - {fileID: 1564648583}
+  - {fileID: 1599665918}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2649,7 +2728,7 @@ MonoBehaviour:
   morning_bg: {fileID: 594252082}
   afternoon_bg: {fileID: 976465926}
   night_bg: {fileID: 1878302855}
-  patience_counter: {fileID: 1503869165}
+  patience_counter: {fileID: 1599665919}
   order_ticket: {fileID: 1564648584}
   day_number: 3
 --- !u!114 &2143017701

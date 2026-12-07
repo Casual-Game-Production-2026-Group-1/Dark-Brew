@@ -9,7 +9,7 @@ public class SceneController : SaveData
     public Image morning_bg;
     public Image afternoon_bg;
     public Image night_bg;
-    public Text patience_counter;
+    public PatienceIcon patience_counter;
     public OrderTicket order_ticket;
     protected internal float time;
     public int day_number;

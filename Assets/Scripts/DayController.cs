@@ -37,6 +37,8 @@ public class DayController : SceneController
 
         afternoon_customer = customers.Count - (bg_change * 2);
         night_customer = customers.Count - bg_change;
+
+        patience_counter.Refresh(customers[0].max_patience);
     }
 
     // Update is called once per frames
@@ -68,7 +70,7 @@ public class DayController : SceneController
             }
 
             // Placeholder text
-            patience_counter.text = Mathf.RoundToInt(customer_patience).ToString() + " / " + customers[0].max_patience.ToString();
+            patience_counter.UpdatePatience(customer_patience);
         }
     }
 
@@ -103,6 +105,7 @@ public class DayController : SceneController
                 afternoon_bg.CrossFadeAlpha(0.0f, 5.0f, false);
                 //night_bg.CrossFadeAlpha(255.0f, 5.0f, false);
             }
+            patience_counter.Refresh(customers[0].max_patience);
         }
         else
         {

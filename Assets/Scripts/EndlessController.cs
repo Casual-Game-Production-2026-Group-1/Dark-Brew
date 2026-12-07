@@ -33,6 +33,7 @@ public class EndlessController : SceneController
         }
 
         FormatTicket();
+        patience_counter.Refresh(customers[current_customer].max_patience);
     }
 
     // Update is called once per frames
@@ -64,7 +65,7 @@ public class EndlessController : SceneController
             }
 
             // Placeholder text
-            patience_counter.text = Mathf.RoundToInt(customer_patience).ToString() + " / " + customers[current_customer].max_patience.ToString();
+            patience_counter.UpdatePatience(customer_patience);
         }
     }
 
@@ -91,6 +92,7 @@ public class EndlessController : SceneController
 
         // Update the patience
         customer_patience = 0.0f;
+        patience_counter.Refresh(customers[current_customer].max_patience);
 
         // Update ticket
         FormatTicket();
