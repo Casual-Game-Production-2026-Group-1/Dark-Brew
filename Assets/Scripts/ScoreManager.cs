@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -15,6 +16,7 @@ public class ScoreManager : MonoBehaviour
     public int localDia = 0;
     public SceneController sceneCon;
     int customerCount;
+    int endlessScore;
 
     void Awake()
     {
@@ -31,6 +33,15 @@ public class ScoreManager : MonoBehaviour
         else
         {
             Destroy(gameObject);
+        }
+    }
+
+    void Start()
+    {
+        if (sceneCon is EndlessController)
+        {
+            localDia = -1;
+            dialogueScore = -1;
         }
     }
 
@@ -104,13 +115,22 @@ public class ScoreManager : MonoBehaviour
     public void resetLocals()
     {
         localCof = 0;
-        localDia = 0;
+        if (sceneCon is EndlessController)
+        {
+            localDia = -1;
+            endlessScore += 1;
+        }
+        else localDia = 0;
     }
 
     public void lose()
     {
+        if (endlessScore > sceneCon.current_highest_endless)
+        {
+            sceneCon.current_highest_endless = endlessScore;
+            sceneCon.SaveFile(new Dictionary<string, int> { { "highest_endless", sceneCon.current_highest_endless } });
+        }
         Debug.Log("You died");
         SceneManager.LoadScene("GameOver");
-
     }
 }

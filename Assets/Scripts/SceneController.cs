@@ -12,6 +12,14 @@ public class SceneController : SaveData
     public Text patience_counter;
     public OrderTicket order_ticket;
     protected internal float time;
+    public int day_number;
+
+    protected override void Start()
+    {
+        current_last_day = day_number;
+        SaveFile(new Dictionary<string, int> { { "last_day", current_last_day } });
+        base.Start();
+    }
 
     protected virtual void Update()
     {

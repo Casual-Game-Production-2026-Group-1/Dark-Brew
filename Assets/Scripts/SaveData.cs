@@ -15,6 +15,7 @@ public class SaveData : MonoBehaviour
     public int current_day4_score = 0;
     public int current_day5_score = 0;
     public int current_last_death = 0;
+    public int current_last_day = 0;
 
     protected virtual void Start()
     {
@@ -39,7 +40,7 @@ public class SaveData : MonoBehaviour
         else file = File.Create(destination);
 
         // Format new data
-        GameData data = new GameData(current_global_score, current_highest_endless, current_day1_score, current_day2_score, current_day3_score, current_day4_score, current_day5_score, current_last_death);
+        GameData data = new GameData(current_global_score, current_highest_endless, current_day1_score, current_day2_score, current_day3_score, current_day4_score, current_day5_score, current_last_death, current_last_day);
         BinaryFormatter bf = new BinaryFormatter();
         bf.Serialize(file, data);
         file.Close();
@@ -75,6 +76,7 @@ public class SaveData : MonoBehaviour
             if (entry.Key == "day4_score") data.day4_score = entry.Value;
             if (entry.Key == "day5_score") data.day5_score = entry.Value;
             if (entry.Key == "last_death") data.last_death = entry.Value;
+            if (entry.Key == "last_day") data.last_day = entry.Value;
         }
 
         // Verify it exists, return error if it doesn't
@@ -97,6 +99,7 @@ public class SaveData : MonoBehaviour
         Debug.Log("Day 4 score: " + data.day4_score);
         Debug.Log("Day 5 score: " + data.day5_score);
         Debug.Log("Last death: " + data.last_death);
+        Debug.Log("Last day: " + data.last_day);
     }
 
     public void LoadFile()
@@ -126,6 +129,7 @@ public class SaveData : MonoBehaviour
         current_day4_score = data.day4_score;
         current_day5_score = data.day5_score;
         current_last_death = data.last_death;
+        current_last_day = data.last_day;
 
         Debug.Log("Global score: " + data.global_score);
         Debug.Log("Highest endless: " + data.highest_endless);
@@ -135,5 +139,6 @@ public class SaveData : MonoBehaviour
         Debug.Log("Day 4 score: " + data.day4_score);
         Debug.Log("Day 5 score: " + data.day5_score);
         Debug.Log("Last death: " + data.last_death);
+        Debug.Log("Last day: " + data.last_day);
     }
 }

@@ -2430,6 +2430,8 @@ MonoBehaviour:
   current_day3_score: 0
   current_day4_score: 0
   current_day5_score: 0
+  current_last_death: 0
+  current_last_day: 0
   customers:
   - {fileID: 1279990655}
   - {fileID: 235892440}
@@ -2446,6 +2448,7 @@ MonoBehaviour:
   night_bg: {fileID: 1878302855}
   patience_counter: {fileID: 1503869165}
   order_ticket: {fileID: 1564648584}
+  day_number: 1
 --- !u!114 &2143017701
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -17,7 +17,13 @@ public class GameOver : SaveData
     }
     public void PlayAgain()
     {
-        SceneManager.LoadScene("TestScene");
+        if (current_last_day == 1) SceneManager.LoadScene("Day1");
+        else if (current_last_day == 2) SceneManager.LoadScene("Day2");
+        else if (current_last_day == 3) SceneManager.LoadScene("Day3");
+        else if (current_last_day == 4) SceneManager.LoadScene("Day4");
+        else if (current_last_day == 5) SceneManager.LoadScene("Day5");
+        else if (current_last_day == 6) SceneManager.LoadScene("Endless");
+        else SceneManager.LoadScene("TestScene");
     }
 
     public void MainMenu()

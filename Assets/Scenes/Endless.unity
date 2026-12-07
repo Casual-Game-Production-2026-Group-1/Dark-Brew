@@ -4447,6 +4447,8 @@ MonoBehaviour:
   current_day3_score: 0
   current_day4_score: 0
   current_day5_score: 0
+  current_last_death: 0
+  current_last_day: 0
   customers:
   - {fileID: 1470983367}
   - {fileID: 999372264}
@@ -4465,6 +4467,7 @@ MonoBehaviour:
   night_bg: {fileID: 1878302855}
   patience_counter: {fileID: 1503869165}
   order_ticket: {fileID: 1372632783}
+  day_number: 6
   loop_patience_mod: 0.2
 --- !u!114 &2143017702
 MonoBehaviour:
@@ -4479,10 +4482,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScoreManager
   coffeeScore: 0
-  dialogueScore: 0
+  dialogueScore: -1
   stars: 0
   localCof: 0
-  localDia: 0
+  localDia: -1
   sceneCon: {fileID: 2143017701}
 --- !u!1001 &5009440504581663490
 PrefabInstance:
