@@ -155,6 +155,8 @@ MonoBehaviour:
   current_day3_score: 0
   current_day4_score: 0
   current_day5_score: 0
+  current_last_death: 0
+  current_last_day: 0
 --- !u!4 &27907766
 Transform:
   m_ObjectHideFlags: 0
@@ -397,6 +399,18 @@ PrefabInstance:
       propertyPath: save_data
       value: 
       objectReference: {fileID: 27907765}
+    - target: {fileID: 5213391166175624074, guid: 21f7c761751126a41a35507aa80500be, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 367601af728d3ca47bf18148a83703b3, type: 2}
+    - target: {fileID: 5213391166175624074, guid: 21f7c761751126a41a35507aa80500be, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -2900753416127939391, guid: 367601af728d3ca47bf18148a83703b3, type: 2}
+    - target: {fileID: 5213391166175624074, guid: 21f7c761751126a41a35507aa80500be, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5495769227272170499, guid: 21f7c761751126a41a35507aa80500be, type: 3}
       propertyPath: m_Pivot.x
       value: 0
