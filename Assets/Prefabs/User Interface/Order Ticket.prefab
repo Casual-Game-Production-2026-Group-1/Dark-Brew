@@ -142,22 +142,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dcf821b638e9e004b90ebcee379c25f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrderTicket
-  light_roast: {fileID: 3954336959338629825}
-  medium_roast: {fileID: 1624850940883397487}
-  dark_roast: {fileID: 9083867288544945560}
-  light_brew: {fileID: 1557578093906494857}
-  medium_brew: {fileID: 4944183742349537656}
-  dark_brew: {fileID: 1274932381953578864}
-  nut_milk: {fileID: 6810129608783786567}
-  animal_milk: {fileID: 8353041963134768000}
-  ice: {fileID: 5707352859542183790}
-  chocolate: {fileID: 7009156601859369756}
-  sugar: {fileID: 9127465796340572820}
-  caramel: {fileID: 5973863978784636926}
-  cinnamon: {fileID: 2942459496120133741}
-  salt: {fileID: 5299173076458130904}
-  nutmeg: {fileID: 6046168837566289439}
-  espresso: {fileID: 6823024150289439698}
+  light_roast: {fileID: 1041851356406177924}
+  medium_roast: {fileID: 2882990233721400619}
+  dark_roast: {fileID: 3434093449093449284}
+  light_brew: {fileID: 5589341928097449640}
+  medium_brew: {fileID: 5947639333712851950}
+  dark_brew: {fileID: 684928506143886159}
+  nut_milk: {fileID: 711404505063116438}
+  animal_milk: {fileID: 2622148646928900370}
+  ice: {fileID: 1596872752768888778}
+  chocolate: {fileID: 3480118161081491865}
+  sugar: {fileID: 3337860652519116040}
+  caramel: {fileID: 2514006924069165591}
+  cinnamon: {fileID: 8177068654926488220}
+  salt: {fileID: 6560296766360136338}
+  nutmeg: {fileID: 5129380218049565429}
+  espresso: {fileID: 5178525672912954827}
   customer_name: {fileID: 1575689040875454134}
   start_hidden: 1
 --- !u!1 &1274932381953578864

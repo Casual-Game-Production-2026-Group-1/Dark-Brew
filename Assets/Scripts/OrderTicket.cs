@@ -1,29 +1,30 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class OrderTicket : MonoBehaviour
 {
     // Roast refs
-    public GameObject light_roast;
-    public GameObject medium_roast;
-    public GameObject dark_roast;
+    public SpriteRenderer light_roast;
+    public SpriteRenderer medium_roast;
+    public SpriteRenderer dark_roast;
 
     // Brew refs
-    public GameObject light_brew;
-    public GameObject medium_brew;
-    public GameObject dark_brew;
+    public SpriteRenderer light_brew;
+    public SpriteRenderer medium_brew;
+    public SpriteRenderer dark_brew;
 
     // Ingredient refs
-    public GameObject nut_milk;
-    public GameObject animal_milk;
-    public GameObject ice;
-    public GameObject chocolate;
-    public GameObject sugar;
-    public GameObject caramel;
-    public GameObject cinnamon;
-    public GameObject salt;
-    public GameObject nutmeg;
-    public GameObject espresso;
+    public SpriteRenderer nut_milk;
+    public SpriteRenderer animal_milk;
+    public SpriteRenderer ice;
+    public SpriteRenderer chocolate;
+    public SpriteRenderer sugar;
+    public SpriteRenderer caramel;
+    public SpriteRenderer cinnamon;
+    public SpriteRenderer salt;
+    public SpriteRenderer nutmeg;
+    public SpriteRenderer espresso;
 
     // Text ref
     public UnityEngine.UI.Text customer_name;
@@ -47,99 +48,161 @@ public class OrderTicket : MonoBehaviour
     {
         ResetOrder();
         customer_name.text = order_name;
+        Color tmp = new Color(1, 1, 1);
+        tmp.a = 1;
         foreach (string item in order)
         {
             if (item == "light_roast")
             {
-                light_roast.SetActive(true);
+                tmp = light_roast.color;
+                tmp.a = 1;
+                light_roast.color = tmp;
             }
             else if (item == "medium_roast")
             {
-                light_roast.SetActive(true);
-                medium_roast.SetActive(true);
+                tmp = light_roast.color;
+                tmp.a = 1;
+                light_roast.color = tmp;
+                tmp = medium_roast.color;
+                tmp.a = 1;
+                medium_roast.color = tmp;
             }
             else if (item == "dark_roast")
             {
-                light_roast.SetActive(true);
-                medium_roast.SetActive(true);
-                dark_roast.SetActive(true);
+                tmp = light_roast.color;
+                tmp.a = 1;
+                light_roast.color = tmp;
+                tmp = medium_roast.color;
+                tmp.a = 1;
+                medium_roast.color = tmp;
+                tmp = dark_roast.color;
+                tmp.a = 1;
+                dark_roast.color = tmp;
             }
             else if (item == "light_brew")
             {
-                light_brew.SetActive(true);
+                tmp = light_brew.color;
+                tmp.a = 1;
+                light_brew.color = tmp;
             }
             else if (item == "medium_brew")
             {
-                light_brew.SetActive(true);
-                medium_brew.SetActive(true);
+                tmp = light_brew.color;
+                tmp.a = 1;
+                light_brew.color = tmp;
+                tmp = medium_brew.color;
+                tmp.a = 1;
+                medium_brew.color = tmp;
             }
             else if (item == "dark_brew")
             {
-                light_brew.SetActive(true);
-                medium_brew.SetActive(true);
-                dark_brew.SetActive(true);
+                tmp = light_brew.color;
+                tmp.a = 1;
+                light_brew.color = tmp;
+                tmp = medium_brew.color;
+                tmp.a = 1;
+                medium_brew.color = tmp;
+                tmp = dark_brew.color;
+                tmp.a = 1;
+                dark_brew.color = tmp;
             }
             else if (item == "ice")
             {
-                ice.SetActive(true);
+                tmp = new Color(1, 1, 1);
+                tmp.a = 1;
+                ice.color = tmp;
             }
             else if (item == "cinnamon")
             {
-                cinnamon.SetActive(true);
+                tmp = new Color(1, 1, 1);
+                tmp.a = 1;
+                cinnamon.color = tmp;
             }
             else if (item == "nutmeg")
             {
-                nutmeg.SetActive(true);
+                tmp = new Color(1, 1, 1);
+                tmp.a = 1;
+                nutmeg.color = tmp;
             }
             else if (item == "salt")
             {
-                salt.SetActive(true);
+                tmp = new Color(1, 1, 1);
+                tmp.a = 1;
+                salt.color = tmp;
             }
             else if (item == "sugar")
             {
-                sugar.SetActive(true);
+                tmp = new Color(1, 1, 1);
+                tmp.a = 1;
+                sugar.color = tmp;
             }
             else if (item == "caramel")
             {
-                caramel.SetActive(true);
+                tmp = new Color(1, 1, 1);
+                tmp.a = 1;
+                caramel.color = tmp;
             }
             else if (item == "chocolate")
             {
-                chocolate.SetActive(true);
+                tmp = new Color(1, 1, 1);
+                tmp.a = 1;
+                chocolate.color = tmp;
             }
             else if (item == "espresso_shot")
             {
-                espresso.SetActive(true);
+                tmp = new Color(1, 1, 1);
+                tmp.a = 1;
+                espresso.color = tmp;
             }
             else if (item == "animal_milk")
             {
-                animal_milk.SetActive(true);
+                tmp = new Color(1, 1, 1);
+                tmp.a = 1;
+                animal_milk.color = tmp;
             }
             else if (item == "nut_milk")
             {
-                nut_milk.SetActive(true);
+                tmp = new Color(1, 1, 1);
+                tmp.a = 1;
+                nut_milk.color = tmp;
             }
         }
     }
 
     public void ResetOrder()
     {
-        light_roast.SetActive(false);
-        medium_roast.SetActive(false);
-        dark_roast.SetActive(false);
-        light_brew.SetActive(false);
-        medium_brew.SetActive(false);
-        dark_brew.SetActive(false);
-        nut_milk.SetActive(false);
-        animal_milk.SetActive(false);
-        ice.SetActive(false);
-        chocolate.SetActive(false);
-        sugar.SetActive(false);
-        caramel.SetActive(false);
-        cinnamon.SetActive(false);
-        salt.SetActive(false);
-        nutmeg.SetActive(false);
-        espresso.SetActive(false);
+        Color tmp = new Color(1, 1, 1);
+        tmp.a = 0;
+        tmp = light_roast.color;
+        tmp.a = 0;
+        light_roast.color = tmp;
+        tmp = medium_roast.color;
+        tmp.a = 0;
+        medium_roast.color = tmp;
+        tmp = dark_roast.color;
+        tmp.a = 0;
+        dark_roast.color = tmp;
+        tmp = light_brew.color;
+        tmp.a = 0;
+        light_brew.color = tmp;
+        tmp = medium_brew.color;
+        tmp.a = 0;
+        medium_brew.color = tmp;
+        tmp = dark_brew.color;
+        tmp.a = 0;
+        dark_brew.color = tmp;
+        tmp = new Color(1, 1, 1);
+        tmp.a = 0;
+        nut_milk.color = tmp;
+        animal_milk.color = tmp;
+        ice.color = tmp;
+        chocolate.color = tmp;
+        sugar.color = tmp;
+        caramel.color = tmp;
+        cinnamon.color = tmp;
+        salt.color = tmp;
+        nutmeg.color = tmp;
+        espresso.color = tmp;
 
         customer_name.text = "";
     }
