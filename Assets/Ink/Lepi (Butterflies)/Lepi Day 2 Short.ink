@@ -3,7 +3,7 @@ VAR player_score = 0
 Hi Welcome to Dark Brew.
 * What can I get ya?
 -
-(Lepi) Hello again, I shall have an Americano.
+(Lepi) Hello again, I shall have an iced dark brew, light roast with salt, nutmeg and almond milk.
 
 * Sure thing Lepi, coming right up.
 -

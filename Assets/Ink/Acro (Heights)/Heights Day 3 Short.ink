@@ -3,7 +3,7 @@ VAR player_score = 0
 (You) Hey Acro, hows it going?
 * What can I get for you today?
 -
-(Acro) I'll have a Medium light cinnamon latte
+(Acro) I'll have a Medium Roast, light brew with salt, sugar and nutmeg.
 * Gotcha, coming right up.
 -
 * How is the construction coming?

@@ -2,7 +2,7 @@ VAR player_score = 0
 (You) Hi Acro, welcome back in.
 * What would you like, your usual?
 -
-(Acro) I'll have a large dark roast Americano
+(Acro) I'll have a dark roast, light brew with cinnamon and caramel.
 * Sounds good, coming right up.
 -
 * Big day ahead?
