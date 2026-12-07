@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class DayController : SceneController
 {
@@ -108,6 +109,8 @@ public class DayController : SceneController
         {
             // TODO: Replace with end of day code
             print("End of day");
+            ScoreManager.Instance.dayScore();
+            SceneManager.LoadScene("Results");
         }
     }
 
