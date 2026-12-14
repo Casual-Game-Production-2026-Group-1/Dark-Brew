@@ -14,7 +14,7 @@ public class SceneController : SaveData
     protected override void Start()
     {
         current_last_day = day_number;
-        SaveFile(new Dictionary<string, int> { { "last_day", current_last_day } });
+        SaveFile(new Dictionary<string, int> { { "last_day", day_number } });
         bg.Morning();
         base.Start();
     }

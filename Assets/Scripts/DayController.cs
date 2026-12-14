@@ -44,6 +44,7 @@ public class DayController : SceneController
     protected override void Update()
     {
         base.Update();
+        FormatTicket();
         if (!lose_state)
         {
             // Customer Patience

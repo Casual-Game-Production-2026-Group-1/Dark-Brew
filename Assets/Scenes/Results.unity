@@ -1195,7 +1195,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Results
   current_global_score: 0
   current_highest_endless: 0
-  current_day1_score: 1
+  current_day1_score: 0
   current_day2_score: 0
   current_day3_score: 0
   current_day4_score: 0

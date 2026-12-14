@@ -39,7 +39,7 @@ public class Draggable : TouchManager
 
         init_order = this.GetComponent<SpriteRenderer>().sortingOrder;
 
-        audio_source = Object.FindAnyObjectByType<AudioSource>();
+        audio_source = FindAudioSource();
     }
 
     // Update is called once per frame

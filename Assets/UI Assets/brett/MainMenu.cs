@@ -22,7 +22,7 @@ public class MainMenu : MonoBehaviour
     public AudioClip cancel_sound;
     void Start()
     {
-        audio_source = Object.FindAnyObjectByType<AudioSource>();
+        audio_source = FindAudioSource();
     }
     public void ButtonSound()
     {

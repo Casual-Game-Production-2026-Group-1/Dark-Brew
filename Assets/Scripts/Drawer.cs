@@ -19,7 +19,7 @@ public class Drawer : MonoBehaviour
     {
         init_pos = this.transform.localPosition;
         lerp_pos = init_pos;
-        audio_source = Object.FindAnyObjectByType<AudioSource>();
+        audio_source = FindAudioSource();
     }
 
     void Update()

@@ -121,30 +121,31 @@ public class ScoreManager : MonoBehaviour
     {
         CalcStars();
         print(stars);
+        sceneCon.SaveFile(new Dictionary<string, int> { { "last_day", sceneCon.day_number } });
         if (sceneCon.day_number == 1)
         {
             sceneCon.current_day1_score = stars;
-            sceneCon.SaveFile(new Dictionary<string, int> { { "day1_score", sceneCon.current_day1_score } });
+            sceneCon.SaveFile(new Dictionary<string, int> { { "day1_score", stars } });
         }
         else if (sceneCon.day_number == 2)
         {
             sceneCon.current_day2_score = stars;
-            sceneCon.SaveFile(new Dictionary<string, int> { { "day2_score", sceneCon.current_day2_score } });
+            sceneCon.SaveFile(new Dictionary<string, int> { { "day2_score", stars } });
         }
-        if (sceneCon.day_number == 3)
+        else if (sceneCon.day_number == 3)
         {
             sceneCon.current_day3_score = stars;
-            sceneCon.SaveFile(new Dictionary<string, int> { { "day1_score", sceneCon.current_day3_score } });
+            sceneCon.SaveFile(new Dictionary<string, int> { { "day3_score", stars } });
         }
         else if (sceneCon.day_number == 4)
         {
             sceneCon.current_day4_score = stars;
-            sceneCon.SaveFile(new Dictionary<string, int> { { "day2_score", sceneCon.current_day4_score } });
+            sceneCon.SaveFile(new Dictionary<string, int> { { "day4_score", stars } });
         }
-        if (sceneCon.day_number == 5)
+        else if (sceneCon.day_number == 5)
         {
             sceneCon.current_day5_score = stars;
-            sceneCon.SaveFile(new Dictionary<string, int> { { "day1_score", sceneCon.current_day5_score } });
+            sceneCon.SaveFile(new Dictionary<string, int> { { "day5_score", stars } });
         }
     }
 
@@ -153,7 +154,7 @@ public class ScoreManager : MonoBehaviour
         if (endlessScore > sceneCon.current_highest_endless)
         {
             sceneCon.current_highest_endless = endlessScore;
-            sceneCon.SaveFile(new Dictionary<string, int> { { "highest_endless", sceneCon.current_highest_endless } });
+            sceneCon.SaveFile(new Dictionary<string, int> { { "highest_endless", endlessScore } });
         }
         Debug.Log("You died");
         SceneManager.LoadScene("GameOver");

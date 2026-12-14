@@ -1,3 +1,4 @@
+using NUnit.Framework.Constraints;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -36,16 +37,26 @@ public class Results : SaveData
         {
             bg.SetActive(false);
         }
-        if (current_day1_score == 1)
+        if (current_last_day == 1) SetActiveStars(current_day1_score);
+        else if (current_last_day == 2) SetActiveStars(current_day2_score);
+        else if (current_last_day == 3) SetActiveStars(current_day3_score);
+        else if (current_last_day == 4) SetActiveStars(current_day4_score);
+        else if (current_last_day == 5) SetActiveStars(current_day5_score);
+        else SetActiveStars(0);
+    }
+
+    void SetActiveStars(int number)
+    {
+        if (number == 1)
         {
             star1.SetActive(true);
         }
-        if (current_day1_score == 2)
+        if (number == 2)
         {
             star1.SetActive(true);
             star2.SetActive(true);
         }
-        if (current_day1_score == 3)
+        if (number == 3)
         {
             star1.SetActive(true);
             star2.SetActive(true);
