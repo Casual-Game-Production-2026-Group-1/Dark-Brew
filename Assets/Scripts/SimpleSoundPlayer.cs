@@ -5,11 +5,11 @@ using static Utilities;
 public class SimpleSoundPlayer : MonoBehaviour
 {
     public List<AudioClip> sounds = new List<AudioClip>();
-    private AudioSource audio_source;
+    public AudioSource audio_source;
 
     void Start()
     {
-        audio_source = Object.FindAnyObjectByType<AudioSource>();
+        audio_source = FindAudioSource();
     }
 
     public void PlaySound(int index)

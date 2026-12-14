@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public static class Utilities
@@ -68,5 +69,18 @@ public static class Utilities
             array[n] = array[k];
             array[k] = temp;
         }
+    }
+
+    public static AudioSource FindAudioSource()
+    {
+        AudioSource[] sources = Object.FindObjectsByType<AudioSource>();
+        foreach (AudioSource source in sources)
+        {
+            if (source.name == "Audio Source")
+            {
+                return source;
+            }
+        }
+        return Object.FindAnyObjectByType<AudioSource>();
     }
 }

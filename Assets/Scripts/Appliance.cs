@@ -16,7 +16,7 @@ public class Appliance : MonoBehaviour
 
     void Start()
     {
-        audio_source = Object.FindAnyObjectByType<AudioSource>();
+        audio_source = FindAudioSource();
     }
 
     public virtual void DropActivate(string input_name, GameObject activator)
